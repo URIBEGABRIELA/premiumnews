@@ -1,0 +1,44 @@
+# Railway Ignore - Archivos que NO se suben a Railway
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Codespaces
+.devcontainer/
+
+# Entornos locales
+.env
+.env.local
+.env.development
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs locales
+logs/
+*.log
+
+# Composer vendor (si usas composer)
+vendor/
+
+# Node modules (si usas npm)
+node_modules/
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+
+# Backups
+*.bak
+*.backup
+*.sql.gz
+
+# MacOS
+.DS_Store

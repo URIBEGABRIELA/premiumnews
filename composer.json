@@ -1,0 +1,8 @@
+{
+  "name": "premiumnews-cms",
+  "description": "CMS para Noticias Premium",
+  "require": {
+    "php": ">=7.3",
+    "culqi/culqi-php": "^1.0"
+  }
+}
